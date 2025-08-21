@@ -1,0 +1,28 @@
+#titulo{
+    color:black
+}
+
+p.texto{
+    color: blue;
+}
+
+p.especial{
+    color: mediumseagreen;
+}
+
+div p {
+    color: aquamarine;
+}
+
+div h2, div h3{
+    color: brown;
+}
+
+/*Se usa de forma general */ 
+*{
+    font-size: 24px;
+    color: black ;
+}
+
+
+/*Realizo cambios para el css*/
